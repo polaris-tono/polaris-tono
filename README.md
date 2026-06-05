@@ -26,17 +26,16 @@
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| [Project One](#) | Short description of what this project does | Java |
-| [Project Two](#) | Short description of what this project does | C++ |
-| [Project Three](#) | Short description of what this project does | Java / C++ |
+| [MazeDashAI](https://github.com/polaris-tono/Maze_Dash_AI) | An Android maze puzzle game where you race against an AI solver powered by BFS and DFS pathfinding algorithms. | Java / Android / Gradle |
+| [QuizBattleApp](https://github.com/polaris-tono/Quiz_Battle_App) | A JavaFX-based interactive quiz platform featuring teacher quiz management, student battles, and real-time score tracking. | Java / JavaFX / Maven |
 
 ---
 
 ## 📊 GitHub Stats
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&hide_border=true)
+![Toni's GitHub Stats](https://github-readme-stats.vercel.app/api?username=polaris-tono&show_icons=true&theme=radial)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=default&hide_border=true)
+![Toni's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=polaris-tono&layout=compact&theme=radial)
 
 ---
 
